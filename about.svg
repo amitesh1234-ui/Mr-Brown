@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-labelledby="title desc">
+<title id="title">Made with care</title><desc id="desc">Illustration of a baker mixing dough</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8c9a8"/><stop offset="1" stop-color="#fff4e7"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#55351f" flood-opacity=".16"/></filter></defs>
+<rect width="900" height="650" rx="34" fill="url(#bg)"/><circle cx="120" cy="110" r="72" fill="#fff" opacity=".35"/><circle cx="790" cy="535" r="115" fill="#fff" opacity=".3"/>
+<g filter="url(#shadow)"><rect x="245" y="330" width="410" height="175" rx="42" fill="#c77c45"/><path d="M300 330 Q450 230 600 330Z" fill="#fff1d9"/><circle cx="450" cy="260" r="95" fill="#f1c28e"/><path d="M355 250 Q360 130 465 145 Q555 150 550 250Z" fill="#fff8ec"/><path d="M380 270 Q450 310 520 270" fill="none" stroke="#9b5a38" stroke-width="10" stroke-linecap="round"/><circle cx="415" cy="245" r="8" fill="#563522"/><circle cx="485" cy="245" r="8" fill="#563522"/><path d="M325 390 Q450 450 575 390" fill="none" stroke="#f8d7a9" stroke-width="18" stroke-linecap="round"/></g>
+<text x="450" y="585" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#563522">Made with care</text>
+</svg>

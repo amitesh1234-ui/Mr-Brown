@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-labelledby="title desc">
+<title id="title">Fresh bread</title><desc id="desc">Illustration of a fresh loaf</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1d2a8"/><stop offset="1" stop-color="#fff4e7"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#55351f" flood-opacity=".16"/></filter></defs>
+<rect width="900" height="650" rx="34" fill="url(#bg)"/><circle cx="120" cy="110" r="72" fill="#fff" opacity=".35"/><circle cx="790" cy="535" r="115" fill="#fff" opacity=".3"/>
+<g filter="url(#shadow)"><ellipse cx="450" cy="390" rx="250" ry="125" fill="#a65e30"/><path d="M210 380 Q220 215 450 215 Q680 215 690 380 Q680 485 450 500 Q220 485 210 380Z" fill="#d9914c"/><path d="M340 275 l-35 75 M455 255 l-30 85 M570 275 l-35 75" stroke="#ffe5b7" stroke-width="25" stroke-linecap="round"/></g>
+<text x="450" y="585" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#563522">Fresh bread</text>
+</svg>

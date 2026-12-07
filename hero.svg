@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-labelledby="title desc">
+<title id="title">Fresh from the oven</title><desc id="desc">Illustration of a golden loaf of bread</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8bd91"/><stop offset="1" stop-color="#fff4e7"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#55351f" flood-opacity=".16"/></filter></defs>
+<rect width="900" height="650" rx="34" fill="url(#bg)"/><circle cx="120" cy="110" r="72" fill="#fff" opacity=".35"/><circle cx="790" cy="535" r="115" fill="#fff" opacity=".3"/>
+<g filter="url(#shadow)"><ellipse cx="450" cy="405" rx="270" ry="125" fill="#9c5a2e"/><path d="M190 390 C195 245 310 190 450 190 C610 190 710 265 710 390 C710 480 600 520 450 520 C300 520 190 480 190 390Z" fill="#d9904c"/><path d="M290 300 Q330 250 385 240 M410 270 Q455 220 505 225 M535 285 Q585 240 625 265" fill="none" stroke="#ffe2a8" stroke-width="28" stroke-linecap="round"/><path d="M260 365 Q450 330 650 365" fill="none" stroke="#f4bd78" stroke-width="9" opacity=".8"/></g>
+<text x="450" y="585" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#563522">Fresh from the oven</text>
+</svg>
